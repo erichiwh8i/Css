@@ -1,0 +1,56 @@
+/* Configurações Gerais */
+
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #1a1a1a; /* Cinza muito escuro */
+    color: #e0e0e0;
+}
+
+/* Header e Navegação */
+header {
+    background-color: #2d2d2d;
+}
+
+nav {
+   background-color: #262626;
+   color: #ffffff;
+   text-align: center;
+}
+
+nav a {
+    background-color: mediumblue;
+    color: #d2a679; /* Tom de madeira clara */
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffffff;
+}
+
+/* Conteúdo Principal */
+main {
+    background-color: #262626;
+}
+
+.bolo {
+    color: #8b5a2b;
+    text-align: center;
+    font-size: 2.5rem;
+}
+
+section {
+ background-color: #2d2d2d;
+}
+
+h2, h3, h4 {
+    color: #d2a679;
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    background-color: #1a1a1a;
+    font-size: 0.9rem;
+    color: #777;
+}
